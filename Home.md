@@ -1,2 +1,7 @@
+Partners: John Crean, Andrew Vena 
+
 # Abstract
 For our senior project, we will be working with Raspberry Pi hardware and programming in Python. We want to make a small ball which holds our hardware, and can easily be rolled around. This ball will, when remotely activated, perform a deauthentication attack, a form of the ever popular denial-of-service attacks. This would be able to disconnect phones and computers in a small area from any Wi-Fi. We will likely use an application for Android phones to remotely activate the attack, as we both have experience programming with Android Studio. If we have enough time, we would also like to upgrade our device to disconnect phones from their data services as well. This is much more difficult than the deauthentication attack, but it would make our device very versatile, potentially for military or police usage. 
+
+#Sprint Update 9/15/2017
+We are still waiting for our hardware to arrive, but we've been looking into how to program a raspberry pi to perform a authentication attack (in Python). We've also built the ball to protect the hardware and allow it to be rolled around. We haven't run into any challenges so far as we haven't started coding just yet, but we will be meeting 3 times in the next week, by the end of which we hope to have the code at least working to take our phones offline momentarily. From there we will move on to increasing the range and duration of the attack.
