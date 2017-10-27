@@ -14,3 +14,6 @@ This week we were able to finish up coding for the first stage of our project. W
 
 # Sprint Update 10/20/2017
 This week we continued working on the deauthentication part of our project. We also are working on moving all of the code for our project from the computer onto our raspberry pi. This shouldn't take that long, as we have already been programming in Python. In the coming week, we will continue to work on getting the deauthentication working consistently, which we have been having some trouble with. After that, we will be ready to move all of our code over to the raspberry pi, which we can then use as a portable device to disable WiFi wherever we choose 
+
+#Sprint Update 10/27/2017
+We only met once this week, and figured out how to get our code working on the raspberry pi. We also made some progress with the deuathentication and will have it done soon. For the most part, we just continued working on all the same stuff from last week. We also fixed a few issues we had with our WiFi card working on campus. Although it still doesn't work on the computers we have using VirtualBox. For the next sprint we hope to have the deauthentication working. If we can do that, we'll start looking into adding a feature to disconnect phones from their data services.
