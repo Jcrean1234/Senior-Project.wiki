@@ -24,5 +24,5 @@ This week we added a few more features to our program. One of these keeps track 
 # Sprint Update 11/10/2017
 This week we started making a function to create a fake WiFi access point to harvest the credentials of people attempting to connect to the signal. In addition, Andrew is almost done transferring the code over to the Raspberry Pi, which should be done soon. Deauthentication has been working, but is still giving us some trouble. Before the next and last sprint we want to get everything working on the Raspberry Pi, and perhaps have the fake WiFi access point feature working, although this was not in our original plans for the project. Then we will continue on in making our poster and preparing our final presentation.
 
-#Sprint Update 11/17/2017
+# Sprint Update 11/17/2017
 We are finishing moving all of our code over to the Raspberry Pi this week, and have been getting everything ready for the final sprint (in my case), and the final presentation. We have almost everything working and we just need to debug a few things before we will be ready to demonstrate our finished project. After we finish all of the debugging and transferring our code, we will start working on our display and talking points for the final presentation.
