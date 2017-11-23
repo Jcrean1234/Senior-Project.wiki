@@ -26,3 +26,6 @@ This week we started making a function to create a fake WiFi access point to har
 
 # Sprint Update 11/17/2017
 We are finishing moving all of our code over to the Raspberry Pi this week, and have been getting everything ready for the final sprint (in my case), and the final presentation. We have almost everything working and we just need to debug a few things before we will be ready to demonstrate our finished project. After we finish all of the debugging and transferring our code, we will start working on our display and talking points for the final presentation.
+
+# Sprint Update 11/24/2017
+This week we didn't work much on our project due to us all leaving early for Thanksgiving, however we're still fixing a few bugs that we weren't able to figure out last week. When we get back to campus we are going to have a few more meetings to figure everything out and get our Hamster Ball device ready for demonstration. If it isn't ready for demonstration at the last sprint we'll have to use a computer, but essentially it does the same thing.
