@@ -29,3 +29,6 @@ We are finishing moving all of our code over to the Raspberry Pi this week, and 
 
 # Sprint Update 11/24/2017
 This week we didn't work much on our project due to us all leaving early for Thanksgiving, however we're still fixing a few bugs that we weren't able to figure out last week. When we get back to campus we are going to have a few more meetings to figure everything out and get our Hamster Ball device ready for demonstration. If it isn't ready for demonstration at the last sprint we'll have to use a computer, but essentially it does the same thing.
+
+# Sprint Update 12/1/2017
+We are currently finishing fixing all the bugs on the Raspberry Pi. We have submitted our logo and are working on our slides, lightning talk points, and poster for the final presentation next Friday. After we finish up the Raspberry Pi we will put it in the hamster ball and have it ready for a live demo (likely using WiFi hotspots again, as we can't attack VuMobile legally)
